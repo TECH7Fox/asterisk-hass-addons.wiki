@@ -24,7 +24,7 @@
 ### Local settings
 ![](https://user-images.githubusercontent.com/29582865/148691564-cf0ccfc2-c533-492f-a6a7-15e431d5f345.png)
 
-1. The number which the doorbell will call. Make sure there is a sipjs-card with that number.
+1. The number which the doorbell will call. Use 444 if you want to call the [default conference room](https://github.com/TECH7Fox/Asterisk-add-on/wiki/Conference) to accept calls without having to need a 24/7 registered extension.
 2. The number of the doorbell, make sure you created an extension for it in /config/asterisk/sip_custom.conf.
 
 ## Asterisk add-on
