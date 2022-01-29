@@ -3,6 +3,8 @@ Welcome to the Asterisk-add-on wiki!
 # Setup
 [Here](https://github.com/TECH7Fox/Asterisk-add-on/blob/main/asterisk/DOCS.md) is everything you need to install, configure and use the add-on as default.
 
+This add-on is made for the [HA-SIP](https://github.com/TECH7Fox/HA-SIP#readme) card and the [Asterisk integration](https://github.com/TECH7Fox/Asterisk-integration#readme).
+
 # Support
 
 ## Issues
