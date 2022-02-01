@@ -38,13 +38,33 @@ The [HA-SIP](https://github.com/TECH7Fox/HA-SIP) card can _autocall_ a number fr
 ### Parking
 
 With parking, the doorbell parks itself and wait for the other to retrieve the call.
-
 [The add-on includes parking by default.](https://github.com/TECH7Fox/Asterisk-add-on/wiki/parking)
 
+The parking space is configured in `res_parking.conf`.
+```
+[default]
+parkext => 700
+parkpos => 701-703
+context => parkedcalls
+parkingtime => 60
+comebacktoorigin = no
+comebackcontext = parkedcallstimeout
+parkedmusicclass = default
+```
+
+```
+; for doorbell
+exten => 777,1,Park(,s)
+
+; for other user. 701 is the parking position.
+exten => 888,1,ParkedCall(default,701)
+```
+
+[Here](https://wiki.asterisk.org/wiki/display/AST/Asterisk+16+Configuration_res_parking) are all the options for parking.
 ### Conference
 
 By using a conference the doorbell also waits for someone else to join the conference room.
-For this you also need to configure a conference room and users in `conf_bridge.conf`.
+For this you also need to configure a conference room and users in `confbridge.conf`.
 
 ```
 [admin_user]
