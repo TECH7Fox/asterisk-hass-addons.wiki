@@ -9,6 +9,8 @@ The dialplan is set in `extensions.conf`.
 
 If you do have a device which is always registered to accept incoming calls, you can use the normal _**Dial**_ way.
 
+The add-on already has a default dialplan extension that calls the extension your trying to reach.
+
 ### Dial
 
 This code calls 101 when 777 is called.
@@ -113,3 +115,8 @@ You can also try to redial until someone picks up. But this could give a lot of 
 exten => 777,1,Progress()
 exten => 777,n,RetryDial(wait.wav,4,10,SIP/100&SIP/8002&SIP/101) 
 ```
+
+### Queue
+
+WIP (I have no clue what a queue is)
+[Queues](https://wiki.asterisk.org/wiki/display/AST/Building+Queues)
