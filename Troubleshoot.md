@@ -21,9 +21,11 @@ The browser can't find your microphone or camera if you enabled video. Make sure
 ### Requested device not available in secure envirement
 Either the browser can't find your microphone or camera, or you haven't setup SSL properly.
 
-## Integration
+## Home Assistant Asterisk Integration
 
-## Add-on
+TBD
+
+## Home Assistant Asterisk Add-on
 ### Accessing Asterisk CLI
 Install the enhanced SSH & Web terminal addon from the HA community.
 Disable protection mode to be able to access the docker host from the command line.
