@@ -5,7 +5,7 @@ If you know any errors you can add them here. (Public wiki is enabled)
 
 Here are the most common errors.
 
-## Card
+## Home Assistant lovelace Card
 
 ### Cannot read properties... `extension`
 This is because it couldn't find any extension with the same person as the one logged in.
