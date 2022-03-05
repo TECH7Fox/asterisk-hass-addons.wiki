@@ -2,6 +2,10 @@
 
 Linphone is a SIP client app for mobile.
 
+## Configuration
+
+WIP
+
 ## PUSH
 To improve battery life you can use a PUSH message to wake up and register the Linphone app.
 You can send a PUSH message trough the Home Assisant companion app. Here is how to do it.
