@@ -1,4 +1,4 @@
-## Linphone
+# Linphone
 
 Linphone is a SIP client app for mobile.
 
