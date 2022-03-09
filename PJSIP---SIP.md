@@ -1,3 +1,5 @@
+This page is WIP
+
 # Migrate to PJSIP
 The add-on now uses pjsip instead of chan_sip.
 
