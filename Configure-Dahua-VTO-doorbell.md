@@ -24,7 +24,7 @@
 ### Local settings
 ![](https://user-images.githubusercontent.com/29582865/148691564-cf0ccfc2-c533-492f-a6a7-15e431d5f345.png)
 
-1. The number which the doorbell will call. Use 444 if you want to park the call until you answer. That way you don't need a 24/7 registered extension. More info [here](https://github.com/TECH7Fox/Asterisk-add-on/wiki/parking).
+1. The number which the doorbell will call. Use 444 if you want to park the call until you answer. That way you don't need a 24/7 registered extension. More info [here](https://github.com/TECH7Fox/asterisk-hass-addons/wiki/parking).
 2. The number of the doorbell, make sure you created an extension for it in `/config/asterisk/sip_custom.conf`.
 
 ## Asterisk add-on
