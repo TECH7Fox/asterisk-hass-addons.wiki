@@ -28,7 +28,7 @@
 2. The number of the doorbell, make sure you created an extension for it in `/config/asterisk/sip_custom.conf`.
 
 ## Asterisk add-on
-Example `/config/asterisk/sip_custom.conf`
+Example `/config/asterisk/pjsip_custom.conf`
 
 ```
 ; Place your own extensions here.
